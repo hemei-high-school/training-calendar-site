@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-21T16:02:52.357Z",
- "count": 22,
+ "generated_at": "2026-11-23T04:04:02.042Z",
+ "count": 30,
  "events": [
   {
    "id": 70,
@@ -161,6 +161,31 @@
     }
    ],
    "added": "2026-11-11"
+  },
+  {
+   "id": 97,
+   "title": "AI代理人應用於技高英文教學及教育行政實務分享線上研習",
+   "audience": "teacher",
+   "start": "2026-11-24",
+   "end": "2026-11-24",
+   "start_time": "19:00",
+   "end_time": "21:00",
+   "deadline": "",
+   "host": "桃園市立中壢高級中等學校",
+   "location": "Google Meet會議室",
+   "mode": "online",
+   "course_code": "5820020",
+   "signup_url": "https://www4.inservice.edu.tw/NAPP/CourseView.aspx?cid=5820020",
+   "hours": "2",
+   "summary": "AI代理人於技高英文教學與行政應用實作，提升教師與行政人員工作效率。",
+   "tags": [
+    "AI",
+    "英文",
+    "行政"
+   ],
+   "pdf": "https://drive.google.com/file/d/1ixrH8Lyal9EVh4xWrRuBm9zsRALK5w46/view",
+   "attachments": [],
+   "added": "2026-11-23"
   },
   {
    "id": 69,
@@ -401,6 +426,30 @@
    "added": "2026-11-11"
   },
   {
+   "id": 92,
+   "title": "資安鑑識課程-系列I初級課程:資安事件、攻防、駭客入侵、轉帳與防護實務:從 web漏洞實作到密碼與社交工程",
+   "audience": "teacher",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "start_time": "",
+   "end_time": "",
+   "deadline": "2026-12-07",
+   "host": "社團法人台灣E化資安分析管理協會",
+   "location": "",
+   "mode": "online",
+   "course_code": "",
+   "signup_url": "https://forms.gle/3jToBh5MMpk7uDrP6",
+   "hours": "",
+   "summary": "介紹資安事件、攻防、駭客入侵、轉帳與防護實務，從web漏洞實作到密碼與社交工程，適合中學教師。",
+   "tags": [
+    "資安",
+    "資訊"
+   ],
+   "pdf": "https://drive.google.com/file/d/1xesdhD4hs1mwLIBurPF1gMM58Agufgtb/view",
+   "attachments": [],
+   "added": "2026-11-23"
+  },
+  {
    "id": 87,
    "title": "AI教師輔助教學",
    "audience": "teacher",
@@ -428,6 +477,31 @@
     }
    ],
    "added": "2026-11-17"
+  },
+  {
+   "id": 91,
+   "title": "資安鑑識課程-系列I初級課程:資安事件、攻防、駭客入侵、轉帳與防護實務:從 web 漏洞實作到密碼與社交工程",
+   "audience": "teacher",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "start_time": "09:00",
+   "end_time": "16:00",
+   "deadline": "",
+   "host": "社團法人台灣E化資安分析管理協會",
+   "location": "線上課程",
+   "mode": "online",
+   "course_code": "",
+   "signup_url": "",
+   "hours": "6",
+   "summary": "資安鑑識初級課程，實作 web 漏洞、密碼與社交工程防護，適合教師提升資安知能。",
+   "tags": [
+    "資安",
+    "資訊",
+    "科技"
+   ],
+   "pdf": "https://drive.google.com/file/d/1jdq9uwuPBF28jHbp26DiKstqp6J7SY7g/view",
+   "attachments": [],
+   "added": "2026-11-23"
   },
   {
    "id": 55,
@@ -477,6 +551,31 @@
    "pdf": "https://drive.google.com/file/d/1xRFZUvzLGJ3SiDYZfsCFqsUSU5FYxpuQ/view",
    "attachments": [],
    "added": "2026-11-09"
+  },
+  {
+   "id": 96,
+   "title": "2026 ICDL 資訊安全能力競賽",
+   "audience": "teacher",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "start_time": "",
+   "end_time": "",
+   "deadline": "",
+   "host": "財團法人中華民國電腦技能基金會",
+   "location": "國立成功大學自強校區",
+   "mode": "onsite",
+   "course_code": "",
+   "signup_url": "https://www.ctrc.ncku.edu.tw/news/2026q4/26_icdl",
+   "hours": "",
+   "summary": "輔導學生學習資安知識，參與ICDL認證競賽，強化資訊安全應用與認知。",
+   "tags": [
+    "資安",
+    "競賽",
+    "資訊"
+   ],
+   "pdf": "https://drive.google.com/file/d/1u2-iOjQ6I-aJqx8XMTQAIt9IpVKlrBAg/view",
+   "attachments": [],
+   "added": "2026-11-23"
   },
   {
    "id": 88,
@@ -529,6 +628,54 @@
    "added": "2026-11-17"
   },
   {
+   "id": 93,
+   "title": "2027 ICEET 數位學習與教育科技國際研討會",
+   "audience": "teacher",
+   "start": "2027-06-02",
+   "end": "2027-06-02",
+   "start_time": "09:30",
+   "end_time": "16:30",
+   "deadline": "",
+   "host": "國立臺北教育大學資訊科學系,中華資訊與科技教育學會",
+   "location": "政大公企中心A2國際會議廳",
+   "mode": "onsite",
+   "course_code": "",
+   "signup_url": "https://www.cacet.org/iceet-zh-2027",
+   "hours": "",
+   "summary": "探討數位學習與智慧科技在教育領域的創新應用，提升師生AI協作與程式設計能力。",
+   "tags": [
+    "AI",
+    "資訊",
+    "科技"
+   ],
+   "pdf": "https://drive.google.com/file/d/1rHpALqYhsAyXISrHw0oR1BlxvFyNc5Q8/view",
+   "attachments": [],
+   "added": "2026-11-23"
+  },
+  {
+   "id": 94,
+   "title": "教師 AI Skills 入門",
+   "audience": "teacher",
+   "start": "2106-12-03",
+   "end": "2106-12-03",
+   "start_time": "14:00",
+   "end_time": "17:00",
+   "deadline": "",
+   "host": "建國科技大學教學資源發展中心",
+   "location": "Microsoft Teams",
+   "mode": "online",
+   "course_code": "",
+   "signup_url": "https://forms.gle/kwr4935LAfra6jR18",
+   "hours": "3",
+   "summary": "從 Skill 建置到 Al Agent 設定，適合各公私立大專校院教師入門AI Skills。",
+   "tags": [
+    "AI"
+   ],
+   "pdf": "https://drive.google.com/file/d/1LlDiuTGofEQaYJ3M_NdVb5VHHGHMTUXT/view",
+   "attachments": [],
+   "added": "2026-11-23"
+  },
+  {
    "id": 72,
    "title": "115A402926_30091010328_print",
    "audience": "teacher",
@@ -569,6 +716,48 @@
    "pdf": "https://drive.google.com/file/d/1_Suq-y5h-KZHfLhn9U79yIk-uQeF7E7O/view",
    "attachments": [],
    "added": "2026-11-02"
+  },
+  {
+   "id": 90,
+   "title": "att33083",
+   "audience": "teacher",
+   "start": "",
+   "end": "",
+   "start_time": "",
+   "end_time": "",
+   "deadline": "",
+   "host": "",
+   "location": "",
+   "mode": "",
+   "course_code": "",
+   "signup_url": "",
+   "hours": "",
+   "summary": "",
+   "tags": [],
+   "pdf": "https://drive.google.com/file/d/1nT9jTR1nxOO-BbYPeYw-jWG3ubCiJbKy/view",
+   "attachments": [],
+   "added": "2026-11-23"
+  },
+  {
+   "id": 95,
+   "title": "115A700921_20110549314_print",
+   "audience": "teacher",
+   "start": "",
+   "end": "",
+   "start_time": "",
+   "end_time": "",
+   "deadline": "",
+   "host": "",
+   "location": "",
+   "mode": "",
+   "course_code": "",
+   "signup_url": "",
+   "hours": "",
+   "summary": "",
+   "tags": [],
+   "pdf": "https://drive.google.com/file/d/19Mt1omxoGbXW2RBroxWUqOZpOMx47sDB/view",
+   "attachments": [],
+   "added": "2026-11-23"
   }
  ]
 }
