@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-23T16:03:32.503Z",
- "count": 32,
+ "generated_at": "2026-11-24T16:03:11.647Z",
+ "count": 30,
  "events": [
   {
    "id": 70,
@@ -25,35 +25,6 @@
    "pdf": "https://drive.google.com/file/d/1ybP7gDh2OgPzrPs9EUSdpZF8kSqP18OP/view",
    "attachments": [],
    "added": "2026-10-29"
-  },
-  {
-   "id": 84,
-   "title": "AI任務設計師-讓AI成為協作好夥伴線上工作坊",
-   "audience": "teacher",
-   "start": "2026-11-24",
-   "end": "2026-11-24",
-   "start_time": "09:00",
-   "end_time": "12:00",
-   "deadline": "2026-11-19",
-   "host": "臺中市立臺中女子高級中等學校",
-   "location": "Google線上會議",
-   "mode": "online",
-   "course_code": "5816977",
-   "signup_url": "",
-   "hours": "3",
-   "summary": "協助教師認識GIMINI/GPT功能與應用，並安排小型專案操作。",
-   "tags": [
-    "AI",
-    "資訊"
-   ],
-   "pdf": "https://drive.google.com/file/d/1V3KF-yFriZiLFdS71USiDtqHOwr5ICZp/view",
-   "attachments": [
-    {
-     "name": "1151124臺中女中-AI任務設計師-讓AI成為協作好夥伴-研習內容.pdf",
-     "url": "https://drive.google.com/file/d/11il-n-DYQZfBXQBfAYDFdVkOiRptHRBX/view"
-    }
-   ],
-   "added": "2026-11-17"
   },
   {
    "id": 77,
@@ -107,56 +78,6 @@
     }
    ],
    "added": "2026-11-11"
-  },
-  {
-   "id": 97,
-   "title": "AI代理人應用於技高英文教學及教育行政實務分享線上研習",
-   "audience": "teacher",
-   "start": "2026-11-24",
-   "end": "2026-11-24",
-   "start_time": "19:00",
-   "end_time": "21:00",
-   "deadline": "",
-   "host": "桃園市立中壢高級中等學校",
-   "location": "Google Meet會議室",
-   "mode": "online",
-   "course_code": "5820020",
-   "signup_url": "https://www4.inservice.edu.tw/NAPP/CourseView.aspx?cid=5820020",
-   "hours": "2",
-   "summary": "AI代理人於技高英文教學與行政應用實作，提升教師與行政人員工作效率。",
-   "tags": [
-    "AI",
-    "英文",
-    "行政"
-   ],
-   "pdf": "https://drive.google.com/file/d/1ixrH8Lyal9EVh4xWrRuBm9zsRALK5w46/view",
-   "attachments": [],
-   "added": "2026-11-23"
-  },
-  {
-   "id": 98,
-   "title": "AI代理人應用於技高英文教學及教育行政實務分享線上研習",
-   "audience": "teacher",
-   "start": "2026-11-24",
-   "end": "2026-11-24",
-   "start_time": "19:00",
-   "end_time": "21:00",
-   "deadline": "",
-   "host": "桃園市立中壢商業高級中等學校",
-   "location": "Google Meet會議室",
-   "mode": "online",
-   "course_code": "5820020",
-   "signup_url": "https://www4.inservice.edu.tw/NAPP/CourseView.aspx?cid=5820020",
-   "hours": "2",
-   "summary": "AI代理人應用於技高英文教學及教育行政實務分享線上研習。",
-   "tags": [
-    "AI",
-    "英文",
-    "行政"
-   ],
-   "pdf": "https://drive.google.com/file/d/1BB060JMK1LYx82-LGPP-lENvE5rDKXXw/view",
-   "attachments": [],
-   "added": "2026-11-23"
   },
   {
    "id": 69,
@@ -595,6 +516,30 @@
    "pdf": "https://drive.google.com/file/d/1u2-iOjQ6I-aJqx8XMTQAIt9IpVKlrBAg/view",
    "attachments": [],
    "added": "2026-11-23"
+  },
+  {
+   "id": 103,
+   "title": "iPAS AI應用規劃師(初級)證照培訓研習",
+   "audience": "teacher",
+   "start": "2027-01-26",
+   "end": "2027-01-28",
+   "start_time": "",
+   "end_time": "",
+   "deadline": "2027-01-18",
+   "host": "中國科技大學",
+   "location": "",
+   "mode": "hybrid",
+   "course_code": "",
+   "signup_url": "",
+   "hours": "18",
+   "summary": "協助高中職師生增進AI知識與應用能力，準備iPAS AI應用規劃師證照。",
+   "tags": [
+    "AI",
+    "資訊"
+   ],
+   "pdf": "https://drive.google.com/file/d/1iveVpe6OnckjzSAW0V-Nne_K3yo5POpA/view",
+   "attachments": [],
+   "added": "2026-11-24"
   },
   {
    "id": 88,
