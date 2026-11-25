@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-24T16:03:11.647Z",
- "count": 30,
+ "generated_at": "2026-11-25T16:02:49.714Z",
+ "count": 29,
  "events": [
   {
    "id": 70,
@@ -25,30 +25,6 @@
    "pdf": "https://drive.google.com/file/d/1ybP7gDh2OgPzrPs9EUSdpZF8kSqP18OP/view",
    "attachments": [],
    "added": "2026-10-29"
-  },
-  {
-   "id": 77,
-   "title": "Y2-AI輔助專題製作活動設計與評量",
-   "audience": "teacher",
-   "start": "2026-11-25",
-   "end": "2026-11-25",
-   "start_time": "13:50",
-   "end_time": "17:00",
-   "deadline": "2026-11-20",
-   "host": "國立斗六高級中學",
-   "location": "本校科學館1樓視聽一教室",
-   "mode": "onsite",
-   "course_code": "5807026",
-   "signup_url": "",
-   "hours": "3",
-   "summary": "研習AI輔助專題製作活動設計與評量，適合高中部教師。",
-   "tags": [
-    "AI",
-    "科技"
-   ],
-   "pdf": "https://drive.google.com/file/d/1Z09i9Jtuz-O4-2-m5a_3s-jSTF34vpob/view",
-   "attachments": [],
-   "added": "2026-11-09"
   },
   {
    "id": 82,
