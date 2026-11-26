@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-25T16:02:49.714Z",
- "count": 29,
+ "generated_at": "2026-11-26T16:03:10.586Z",
+ "count": 30,
  "events": [
   {
    "id": 70,
@@ -190,29 +190,6 @@
     }
    ],
    "added": "2026-11-09"
-  },
-  {
-   "id": 85,
-   "title": "區塊功能篇-Notion的起手式與底層邏輯",
-   "audience": "teacher",
-   "start": "2026-11-26",
-   "end": "2026-11-26",
-   "start_time": "14:00",
-   "end_time": "17:00",
-   "deadline": "",
-   "host": "國立羅東高級中學",
-   "location": "meet.google.com/vxy-wxur-wsy",
-   "mode": "online",
-   "course_code": "5815079",
-   "signup_url": "",
-   "hours": "3",
-   "summary": "學習Notion區塊功能與底層邏輯，適合教師入門使用。",
-   "tags": [
-    "資訊"
-   ],
-   "pdf": "https://drive.google.com/file/d/1-SpWDAnoTJY7EN-T248Ku_60qCXAdb0p/view",
-   "attachments": [],
-   "added": "2026-11-17"
   },
   {
    "id": 101,
@@ -420,6 +397,31 @@
    "added": "2026-11-23"
   },
   {
+   "id": 104,
+   "title": "Vibe Coding: AI寫程式初體驗",
+   "audience": "teacher",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "start_time": "13:10",
+   "end_time": "15:00",
+   "deadline": "2026-12-16",
+   "host": "新北市私立徐匯高級中學",
+   "location": "本校依納爵樓517教室",
+   "mode": "onsite",
+   "course_code": "5824195",
+   "signup_url": "",
+   "hours": "2",
+   "summary": "提升英文科教師AI數位教學知能，適合高中教師參加。",
+   "tags": [
+    "AI",
+    "程式",
+    "資訊"
+   ],
+   "pdf": "https://drive.google.com/file/d/1f9ZazSIBlZsH06NH4B9qHqRWC5V6U_fw/view",
+   "attachments": [],
+   "added": "2026-11-26"
+  },
+  {
    "id": 55,
    "title": "Gemini 與 Line @ 的火花- Gemini班級經營術",
    "audience": "teacher",
@@ -492,6 +494,30 @@
    "pdf": "https://drive.google.com/file/d/1u2-iOjQ6I-aJqx8XMTQAIt9IpVKlrBAg/view",
    "attachments": [],
    "added": "2026-11-23"
+  },
+  {
+   "id": 105,
+   "title": "繪本變桌遊「AI應用桌遊創作工作坊」",
+   "audience": "student",
+   "start": "2027-01-13",
+   "end": "2027-01-14",
+   "start_time": "",
+   "end_time": "",
+   "deadline": "",
+   "host": "嘉南藥理大學嬰幼兒保育系",
+   "location": "幼老共園示範基地(日月星爺奶學校),嘉義市宣信街252號",
+   "mode": "onsite",
+   "course_code": "",
+   "signup_url": "https://forms.gle/U4PvAt9FxhWNcCpBA",
+   "hours": "",
+   "summary": "運用AI發想並實作桌遊，適合高級中等學校學生參與，完成適合幼兒園使用的實體桌遊。",
+   "tags": [
+    "AI",
+    "營隊"
+   ],
+   "pdf": "https://drive.google.com/file/d/1wmJ1Iq3jEonvyiFMYybUKdNhmc6xpVUr/view",
+   "attachments": [],
+   "added": "2026-11-26"
   },
   {
    "id": 103,
