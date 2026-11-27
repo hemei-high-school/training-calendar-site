@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-26T16:03:10.586Z",
- "count": 30,
+ "generated_at": "2026-11-27T16:02:47.178Z",
+ "count": 29,
  "events": [
   {
    "id": 70,
@@ -54,36 +54,6 @@
     }
    ],
    "added": "2026-11-11"
-  },
-  {
-   "id": 69,
-   "title": "用AI幫老師數位減壓:Gemini+Notebook+GAS教學場域應用與實作",
-   "audience": "teacher",
-   "start": "2026-11-27",
-   "end": "2026-11-27",
-   "start_time": "13:30",
-   "end_time": "17:10",
-   "deadline": "2026-11-25",
-   "host": "國立竹山高級中學",
-   "location": "本校力行樓四樓401電腦教室;GoogleMeet線上會議室",
-   "mode": "hybrid",
-   "course_code": "",
-   "signup_url": "https://forms.gle/mL2sgXQnSuSkE1Ug8",
-   "hours": "3",
-   "summary": "學習使用AI工具Gemini、Notebook、GAS，減輕教師數位教學壓力，適合想提升數位教學能力的教師。",
-   "tags": [
-    "AI",
-    "資訊",
-    "科技"
-   ],
-   "pdf": "https://drive.google.com/file/d/1rjI8qOyTgVdC6Iyc2bZ5OHZ9JNxRUl2L/view",
-   "attachments": [
-    {
-     "name": "1151127竹山高中-數位AI融入教學系列工作坊-研習內容.pdf",
-     "url": "https://drive.google.com/file/d/1xj-m8Gkj7Tv8KMKrWzufedR0uVIOJ0rt/view"
-    }
-   ],
-   "added": "2026-10-29"
   },
   {
    "id": 86,
