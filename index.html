@@ -102,6 +102,7 @@
   .countdown { font-family: var(--mono); }
   .countdown.urgent { color: var(--amber); font-weight: 700; }
   .countdown.urgent::before { content: "[!] "; }
+  .countdown.past { color: var(--muted); }
   .actions { display: flex; gap: 8px; flex-wrap: wrap; }
   .actions a, .actions button {
     font: .85rem var(--mono); text-decoration: none; cursor: pointer;
@@ -199,8 +200,9 @@
   function countdown(deadline, t) {
     if (!deadline) return '';
     const n = days(t, deadline);
-    const label = n <= 0 ? '今天截止' : n === 1 ? '明天截止' : `還有 ${n} 天`;
-    return `<span class="countdown ${n <= CLOSING_DAYS ? 'urgent' : ''}">${fmt(deadline)}（${label}）</span>`;
+    const label = n < 0 ? '已截止' : n === 0 ? '今天截止' : n === 1 ? '明天截止' : `還有 ${n} 天`;
+    const cls = n < 0 ? 'past' : n <= CLOSING_DAYS ? 'urgent' : '';
+    return `<span class="countdown ${cls}">${fmt(deadline)}（${label}）</span>`;
   }
 
   function calendarUrl(e) {
