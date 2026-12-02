@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T16:02:51.411Z",
- "count": 28,
+ "generated_at": "2026-12-02T04:03:04.394Z",
+ "count": 31,
  "events": [
   {
    "id": 70,
@@ -158,6 +158,36 @@
    "pdf": "https://drive.google.com/file/d/1Q5r0tMcJ9fsOPcUQiwpsfdyzqi-eQlCX/view",
    "attachments": [],
    "added": "2026-11-23"
+  },
+  {
+   "id": 106,
+   "title": "AI 時代的語言教學創新：高互動語言課堂實作",
+   "audience": "teacher",
+   "start": "2026-12-04",
+   "end": "2026-12-04",
+   "start_time": "",
+   "end_time": "",
+   "deadline": "",
+   "host": "臺中市立臺中工業高級中等學校",
+   "location": "",
+   "mode": "",
+   "course_code": "5823396",
+   "signup_url": "https://www2.inservice.edu.tw/index_login.aspx",
+   "hours": "",
+   "summary": "AI 時代的語言教學創新：高互動語言課堂實作研習，協助高中職教師提升數位教學能力。",
+   "tags": [
+    "AI",
+    "英文",
+    "科技"
+   ],
+   "pdf": "https://drive.google.com/file/d/1ylItCyjuYa05qMtD66o3ZABG5oWLzY5c/view",
+   "attachments": [
+    {
+     "name": "1151204臺中高工-AI時代的語言教學創新-高互動語言課堂實作-研習內容.pdf",
+     "url": "https://drive.google.com/file/d/1d6mdC33oKVDr4eC-_DKVdRmwrLZFBnoy/view"
+    }
+   ],
+   "added": "2026-12-02"
   },
   {
    "id": 79,
@@ -441,6 +471,31 @@
    "added": "2026-11-23"
   },
   {
+   "id": 107,
+   "title": "2027年歐洲女子資訊奧林匹亞競賽選訓營初選",
+   "audience": "teacher",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "start_time": "14:00",
+   "end_time": "17:00",
+   "deadline": "2026-12-23",
+   "host": "國立臺灣師範大學資訊工程學系",
+   "location": "國立臺灣師範大學、國立彰化師範大學進德校區、國立高雄大學",
+   "mode": "onsite",
+   "course_code": "",
+   "signup_url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11",
+   "hours": "",
+   "summary": "舉辦2027年歐洲女子資訊奧林匹亞競賽選訓營初選，選拔具我國國籍之高中以下女性學生。",
+   "tags": [
+    "程式",
+    "競賽",
+    "營隊"
+   ],
+   "pdf": "https://drive.google.com/file/d/1b8VfCBCSbcZpKyEorBbi-yi4IHCaXjxE/view",
+   "attachments": [],
+   "added": "2026-12-02"
+  },
+  {
    "id": 105,
    "title": "繪本變桌遊「AI應用桌遊創作工作坊」",
    "audience": "student",
@@ -690,6 +745,31 @@
    "pdf": "https://drive.google.com/file/d/1XjYUTPSrPAJ3EiiHSLPzqtCRF2XmDwMB/view",
    "attachments": [],
    "added": "2026-11-23"
+  },
+  {
+   "id": 108,
+   "title": "聯絡人註冊、學生資料報名操作流程說明",
+   "audience": "teacher",
+   "start": "",
+   "end": "",
+   "start_time": "",
+   "end_time": "",
+   "deadline": "",
+   "host": "資訊奧林匹亞計畫辦公室",
+   "location": "",
+   "mode": "online",
+   "course_code": "",
+   "signup_url": "https://apply.k12ea.gov.tw/applySignup",
+   "hours": "",
+   "summary": "說明 TOI 國際奧林匹亞競賽的聯絡人註冊與學生資料報名操作流程，供各校承辦人參閱。",
+   "tags": [
+    "競賽",
+    "資訊",
+    "程式"
+   ],
+   "pdf": "https://drive.google.com/file/d/1ofEleb3VRwo4uewi0YhejKXMY3xrxZgl/view",
+   "attachments": [],
+   "added": "2026-12-02"
   }
  ]
 }
