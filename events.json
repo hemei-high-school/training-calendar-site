@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T04:03:04.394Z",
- "count": 31,
+ "generated_at": "2026-12-03T16:02:49.711Z",
+ "count": 30,
  "events": [
   {
    "id": 70,
@@ -135,29 +135,6 @@
     }
    ],
    "added": "2026-11-09"
-  },
-  {
-   "id": 101,
-   "title": "教師 AI Skills 入門:從 Skill 建置到 AI Agent 設定",
-   "audience": "teacher",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "start_time": "14:00",
-   "end_time": "17:00",
-   "deadline": "2026-11-29",
-   "host": "建國科技大學",
-   "location": "Microsoft Teams",
-   "mode": "online",
-   "course_code": "",
-   "signup_url": "https://forms.gle/QHz4koELfyVAhPsM7",
-   "hours": "",
-   "summary": "協助教師運用 AI 工具於備課、行政作業，從 Skill 建置到 AI Agent 設定。",
-   "tags": [
-    "AI"
-   ],
-   "pdf": "https://drive.google.com/file/d/1Q5r0tMcJ9fsOPcUQiwpsfdyzqi-eQlCX/view",
-   "attachments": [],
-   "added": "2026-11-23"
   },
   {
    "id": 106,
