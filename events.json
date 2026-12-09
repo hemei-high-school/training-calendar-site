@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T16:02:50.560Z",
- "count": 27,
+ "generated_at": "2026-12-09T04:03:45.659Z",
+ "count": 32,
  "events": [
   {
    "id": 82,
@@ -391,6 +391,56 @@
    "added": "2026-12-02"
   },
   {
+   "id": 113,
+   "title": "「數位學習」教師增能工作坊：AI融入教學-EdcafeXKahoot!與數位AI數據分析",
+   "audience": "teacher",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "start_time": "09:00",
+   "end_time": "16:30",
+   "deadline": "2027-01-08",
+   "host": "國立竹山高級中學",
+   "location": "本校科學館二樓自主增能教室及GoogleMeet線上會議室",
+   "mode": "hybrid",
+   "course_code": "",
+   "signup_url": "https://forms.gle/pWipJ6CbsMLFGX4U8",
+   "hours": "6",
+   "summary": "AI融入教學-EdcafeXKahoot!與數位AI數據分析教師增能工作坊，適合對AI教學有興趣的教師參加。",
+   "tags": [
+    "AI",
+    "資訊",
+    "科技"
+   ],
+   "pdf": "https://drive.google.com/file/d/1pqiPdB5VeqHVQRaEwwrO7uxPlMxhABCl/view",
+   "attachments": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": 111,
+   "title": "第七屆日台高校程式工作坊及競賽",
+   "audience": "student",
+   "start": "2027-01-25",
+   "end": "2027-02-28",
+   "start_time": "",
+   "end_time": "",
+   "deadline": "2027-01-10",
+   "host": "靜宜大學資訊學院",
+   "location": "",
+   "mode": "",
+   "course_code": "",
+   "signup_url": "",
+   "hours": "",
+   "summary": "第七屆日台高校程式工作坊及競賽，提供全國高中職生組隊參加的程式培訓與競賽活動。",
+   "tags": [
+    "競賽",
+    "營隊",
+    "程式"
+   ],
+   "pdf": "https://drive.google.com/file/d/11Xuiu1P7D5rQ5Im6aGZagoLcUJLH0zO3/view",
+   "attachments": [],
+   "added": "2026-12-09"
+  },
+  {
    "id": 105,
    "title": "繪本變桌遊「AI應用桌遊創作工作坊」",
    "audience": "student",
@@ -487,6 +537,31 @@
    "pdf": "https://drive.google.com/file/d/1HQk_ve5h3gfoMwP5uf4phZ0-sVxjdOqq/view",
    "attachments": [],
    "added": "2026-11-17"
+  },
+  {
+   "id": 110,
+   "title": "用AI解放您的程式 用AI創造您的未來 OpenVINO Edge AI Agent 實作研討會教師研習營",
+   "audience": "teacher",
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "start_time": "",
+   "end_time": "",
+   "deadline": "",
+   "host": "電子工程系",
+   "location": "",
+   "mode": "onsite",
+   "course_code": "",
+   "signup_url": "",
+   "hours": "",
+   "summary": "由臺北科技大學電子工程系與至盛科技舉辦 OpenVINO Edge AI Agent 實作研討會教師研習營。",
+   "tags": [
+    "AI",
+    "程式",
+    "科技"
+   ],
+   "pdf": "https://drive.google.com/file/d/14oMbPA9ZveJkp9WnL2mLvZZdOLIcQRtg/view",
+   "attachments": [],
+   "added": "2026-12-09"
   },
   {
    "id": 93,
@@ -665,6 +740,48 @@
    "pdf": "https://drive.google.com/file/d/1ofEleb3VRwo4uewi0YhejKXMY3xrxZgl/view",
    "attachments": [],
    "added": "2026-12-02"
+  },
+  {
+   "id": 109,
+   "title": "115A302771_04104332560_print",
+   "audience": "teacher",
+   "start": "",
+   "end": "",
+   "start_time": "",
+   "end_time": "",
+   "deadline": "",
+   "host": "",
+   "location": "",
+   "mode": "",
+   "course_code": "",
+   "signup_url": "",
+   "hours": "",
+   "summary": "",
+   "tags": [],
+   "pdf": "https://drive.google.com/file/d/1KsvSWD50Mnuo7lrPkvflxEMiURWN6lOF/view",
+   "attachments": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": 112,
+   "title": "海報_2027日台高校AI甲子園培訓暨競賽_1_07153527743",
+   "audience": "student",
+   "start": "",
+   "end": "",
+   "start_time": "",
+   "end_time": "",
+   "deadline": "",
+   "host": "",
+   "location": "",
+   "mode": "",
+   "course_code": "",
+   "signup_url": "",
+   "hours": "",
+   "summary": "",
+   "tags": [],
+   "pdf": "https://drive.google.com/file/d/1DhUMJLqzSIFP67t6dgMxTATg2doYTTsd/view",
+   "attachments": [],
+   "added": "2026-12-09"
   }
  ]
 }
