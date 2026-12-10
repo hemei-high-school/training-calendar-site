@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T16:02:47.966Z",
- "count": 30,
+ "generated_at": "2026-12-10T16:02:51.776Z",
+ "count": 29,
  "events": [
   {
    "id": 82,
@@ -30,35 +30,6 @@
     }
    ],
    "added": "2026-11-11"
-  },
-  {
-   "id": 71,
-   "title": "AI 賦能教與學工作坊",
-   "audience": "teacher",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "start_time": "09:00",
-   "end_time": "16:00",
-   "deadline": "2026-11-26",
-   "host": "臺中市立臺中第一高級中等學校",
-   "location": "臺中一中明心館1F生涯專科教室",
-   "mode": "onsite",
-   "course_code": "",
-   "signup_url": "https://forms.gle/hM9tZwfjWK6Mp5i6",
-   "hours": "3",
-   "summary": "建立教師對生成式語言模型在教育定位之正確認知，運用AI工具優化教學資源與備課效能。",
-   "tags": [
-    "AI",
-    "資訊"
-   ],
-   "pdf": "https://drive.google.com/file/d/1QX23Cabx6dbGHmWKI8bfuwzcOjVvK3OH/view",
-   "attachments": [
-    {
-     "name": "1151210臺中一中-AI賦能教與學工作坊-研習內容.pdf",
-     "url": "https://drive.google.com/file/d/1f2oY63uYOkgcEI1WAKKq5s40hbLdO2ak/view"
-    }
-   ],
-   "added": "2026-10-29"
   },
   {
    "id": 80,
