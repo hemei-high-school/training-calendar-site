@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T16:02:51.776Z",
- "count": 29,
+ "generated_at": "2026-12-11T16:03:23.086Z",
+ "count": 27,
  "events": [
   {
    "id": 82,
@@ -82,30 +82,6 @@
    "added": "2026-11-11"
   },
   {
-   "id": 92,
-   "title": "資安鑑識課程-系列I初級課程:資安事件、攻防、駭客入侵、轉帳與防護實務:從 web漏洞實作到密碼與社交工程",
-   "audience": "teacher",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "start_time": "",
-   "end_time": "",
-   "deadline": "2026-12-07",
-   "host": "社團法人台灣E化資安分析管理協會",
-   "location": "",
-   "mode": "online",
-   "course_code": "",
-   "signup_url": "https://forms.gle/3jToBh5MMpk7uDrP6",
-   "hours": "",
-   "summary": "介紹資安事件、攻防、駭客入侵、轉帳與防護實務，從web漏洞實作到密碼與社交工程，適合中學教師。",
-   "tags": [
-    "資安",
-    "資訊"
-   ],
-   "pdf": "https://drive.google.com/file/d/1xesdhD4hs1mwLIBurPF1gMM58Agufgtb/view",
-   "attachments": [],
-   "added": "2026-11-23"
-  },
-  {
    "id": 87,
    "title": "AI教師輔助教學",
    "audience": "teacher",
@@ -156,31 +132,6 @@
     "資訊"
    ],
    "pdf": "https://drive.google.com/file/d/1GdGTdL1PIqsz62AqyYP8hTYFrAZ-iVgF/view",
-   "attachments": [],
-   "added": "2026-11-23"
-  },
-  {
-   "id": 91,
-   "title": "資安鑑識課程-系列I初級課程:資安事件、攻防、駭客入侵、轉帳與防護實務:從 web 漏洞實作到密碼與社交工程",
-   "audience": "teacher",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "start_time": "09:00",
-   "end_time": "16:00",
-   "deadline": "",
-   "host": "社團法人台灣E化資安分析管理協會",
-   "location": "線上課程",
-   "mode": "online",
-   "course_code": "",
-   "signup_url": "",
-   "hours": "6",
-   "summary": "資安鑑識初級課程，實作 web 漏洞、密碼與社交工程防護，適合教師提升資安知能。",
-   "tags": [
-    "資安",
-    "資訊",
-    "科技"
-   ],
-   "pdf": "https://drive.google.com/file/d/1jdq9uwuPBF28jHbp26DiKstqp6J7SY7g/view",
    "attachments": [],
    "added": "2026-11-23"
   },
