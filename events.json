@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T16:03:23.086Z",
- "count": 27,
+ "generated_at": "2026-12-15T16:02:47.055Z",
+ "count": 25,
  "events": [
   {
    "id": 82,
@@ -80,60 +80,6 @@
    "pdf": "https://drive.google.com/file/d/1C4ccdiS57KZXI_reTg7LUim4TDoP9MVC/view",
    "attachments": [],
    "added": "2026-11-11"
-  },
-  {
-   "id": 87,
-   "title": "AI教師輔助教學",
-   "audience": "teacher",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "start_time": "13:00",
-   "end_time": "16:00",
-   "deadline": "2026-12-09",
-   "host": "新北市私立徐匯高級中學",
-   "location": "線上會議室https://meet.google.com/meet/ihg-skoh-fmf",
-   "mode": "online",
-   "course_code": "5818442",
-   "signup_url": "",
-   "hours": "3",
-   "summary": "協助高中自然科教師運用AI融入教學，適合高中教師參加。",
-   "tags": [
-    "AI",
-    "自然"
-   ],
-   "pdf": "https://drive.google.com/file/d/1X_tW2Y5LAdfIFYGgMZ-x0KLs0MKjikt6/view",
-   "attachments": [
-    {
-     "name": "1151215徐匯高中-AI教師輔助教學-研習內容.pdf",
-     "url": "https://drive.google.com/file/d/176wp0Z_c1aTLM44L85WIM8DmaXGgk5uh/view"
-    }
-   ],
-   "added": "2026-11-17"
-  },
-  {
-   "id": 99,
-   "title": "數位學習、資訊融入課程設計或教學分享區域增能工作坊(一)實施計畫：Vibe Coding 實戰",
-   "audience": "teacher",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "start_time": "13:40",
-   "end_time": "16:30",
-   "deadline": "2026-12-09",
-   "host": "臺中市立臺中第一高級中等學校",
-   "location": "臺中市立臺中第一高級中等學校英文科專科教室(慎思樓三樓)",
-   "mode": "onsite",
-   "course_code": "5820883",
-   "signup_url": "http://inservice.edu.tw/",
-   "hours": "3",
-   "summary": "運用Vibe Coding進行數位學習與資訊融入課程設計，提升教學與班級經營。",
-   "tags": [
-    "AI",
-    "程式",
-    "資訊"
-   ],
-   "pdf": "https://drive.google.com/file/d/1GdGTdL1PIqsz62AqyYP8hTYFrAZ-iVgF/view",
-   "attachments": [],
-   "added": "2026-11-23"
   },
   {
    "id": 104,
