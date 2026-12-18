@@ -1,57 +1,7 @@
 {
- "generated_at": "2026-12-16T16:02:48.831Z",
- "count": 24,
+ "generated_at": "2026-12-18T16:02:54.576Z",
+ "count": 22,
  "events": [
-  {
-   "id": 80,
-   "title": "2026資訊科技創新設計暨應用競賽",
-   "audience": "student",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "start_time": "",
-   "end_time": "",
-   "deadline": "2026-12-07",
-   "host": "樹德科技大學資訊學院, 台灣網路智能學會",
-   "location": "樹德科技大學資訊學院",
-   "mode": "onsite",
-   "course_code": "",
-   "signup_url": "https://forms.gle/a98jV7nE5zQ3cmP1A",
-   "hours": "",
-   "summary": "鼓勵高中職學生針對資訊應用、金融科技、大數據及人工智慧等主題提出創新構想的競賽。",
-   "tags": [
-    "AI",
-    "資訊",
-    "競賽"
-   ],
-   "pdf": "https://drive.google.com/file/d/1rEU2rZrpy_9QZ6cPCDqKwRgB7s9FZPyx/view",
-   "attachments": [],
-   "added": "2026-11-09"
-  },
-  {
-   "id": 83,
-   "title": "資訊科技創新設計暨應用競賽",
-   "audience": "student",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "start_time": "",
-   "end_time": "",
-   "deadline": "2026-12-07",
-   "host": "台灣網路智能學會(WIC)",
-   "location": "樹德科技大學(高雄市燕巢區橫山路59號)",
-   "mode": "onsite",
-   "course_code": "",
-   "signup_url": "",
-   "hours": "",
-   "summary": "資訊科技創新設計暨應用競賽，鼓勵高中職學生發揮創意，提出資訊科技解決方案。",
-   "tags": [
-    "AI",
-    "資訊",
-    "競賽"
-   ],
-   "pdf": "https://drive.google.com/file/d/1C4ccdiS57KZXI_reTg7LUim4TDoP9MVC/view",
-   "attachments": [],
-   "added": "2026-11-11"
-  },
   {
    "id": 104,
    "title": "Vibe Coding: AI寫程式初體驗",
