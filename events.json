@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T16:02:54.576Z",
- "count": 22,
+ "generated_at": "2026-12-19T16:02:46.159Z",
+ "count": 21,
  "events": [
   {
    "id": 104,
@@ -75,31 +75,6 @@
    "pdf": "https://drive.google.com/file/d/1xRFZUvzLGJ3SiDYZfsCFqsUSU5FYxpuQ/view",
    "attachments": [],
    "added": "2026-11-09"
-  },
-  {
-   "id": 96,
-   "title": "2026 ICDL 資訊安全能力競賽",
-   "audience": "teacher",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "start_time": "",
-   "end_time": "",
-   "deadline": "",
-   "host": "財團法人中華民國電腦技能基金會",
-   "location": "國立成功大學自強校區",
-   "mode": "onsite",
-   "course_code": "",
-   "signup_url": "https://www.ctrc.ncku.edu.tw/news/2026q4/26_icdl",
-   "hours": "",
-   "summary": "輔導學生學習資安知識，參與ICDL認證競賽，強化資訊安全應用與認知。",
-   "tags": [
-    "資安",
-    "競賽",
-    "資訊"
-   ],
-   "pdf": "https://drive.google.com/file/d/1u2-iOjQ6I-aJqx8XMTQAIt9IpVKlrBAg/view",
-   "attachments": [],
-   "added": "2026-11-23"
   },
   {
    "id": 107,
