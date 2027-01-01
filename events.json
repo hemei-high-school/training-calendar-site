@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T16:02:46.362Z",
- "count": 19,
+ "generated_at": "2027-01-01T16:02:46.380Z",
+ "count": 17,
  "events": [
   {
    "id": 81,
@@ -272,48 +272,6 @@
    "pdf": "https://drive.google.com/file/d/1LlDiuTGofEQaYJ3M_NdVb5VHHGHMTUXT/view",
    "attachments": [],
    "added": "2026-11-23"
-  },
-  {
-   "id": 72,
-   "title": "115A402926_30091010328_print",
-   "audience": "teacher",
-   "start": "",
-   "end": "",
-   "start_time": "",
-   "end_time": "",
-   "deadline": "",
-   "host": "",
-   "location": "",
-   "mode": "",
-   "course_code": "",
-   "signup_url": "",
-   "hours": "",
-   "summary": "",
-   "tags": [],
-   "pdf": "https://drive.google.com/file/d/1GXnqTth1Cq1YZDHJor8Ii5bHGBDvVaEe/view",
-   "attachments": [],
-   "added": "2026-11-02"
-  },
-  {
-   "id": 74,
-   "title": "11530111751_1_print",
-   "audience": "teacher",
-   "start": "",
-   "end": "",
-   "start_time": "",
-   "end_time": "",
-   "deadline": "",
-   "host": "",
-   "location": "",
-   "mode": "",
-   "course_code": "",
-   "signup_url": "",
-   "hours": "",
-   "summary": "",
-   "tags": [],
-   "pdf": "https://drive.google.com/file/d/1_Suq-y5h-KZHfLhn9U79yIk-uQeF7E7O/view",
-   "attachments": [],
-   "added": "2026-11-02"
   },
   {
    "id": 90,
